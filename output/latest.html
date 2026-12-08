@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>📜 从失败中崛起的创始人智慧</title>
+<title>💕 每日一摘 · 爱与孤独</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -22,25 +22,20 @@
     box-shadow: 0 2px 12px rgba(0,0,0,0.04);
   }
 
+  /* 头部 - 日期与主题 */
   .header {
     text-align: center;
     padding-bottom: 24px;
     margin-bottom: 30px;
     border-bottom: 1px solid #eee;
   }
-  .date { font-size: 13px; color: #999; letter-spacing: 2px; margin-bottom: 8px; }
-  .article-title {
-    font-size: 22px;
-    font-weight: 600;
-    line-height: 1.4;
-    color: #222;
-    margin-bottom: 6px;
-  }
-  .theme-tag {
+  .date { font-size: 13px; color: #999; letter-spacing: 2px; }
+  .theme-label {
     display: inline-block;
-    padding: 3px 14px;
+    margin-top: 10px;
+    padding: 4px 16px;
     border-radius: 20px;
-    font-size: 12px;
+    font-size: 13px;
     color: #fff;
   }
   .theme-courage-growth { background: #e74c3c; }
@@ -48,42 +43,70 @@
   .theme-life-wisdom { background: #4caf50; }
   .theme-dreams-perseverance { background: #ff9800; }
   .theme-biographies { background: #2196f3; }
+  .theme-default { background: #9c27b0; }
 
-  .content {
-    font-size: 16px;
+  /* 每日引言 */
+  .epigraph {
+    text-align: center;
+    font-size: 14px;
+    color: #888;
+    font-style: italic;
+    margin-bottom: 32px;
+    padding: 0 10px;
+  }
+  .epigraph::before { content: "「"; color: #ccc; }
+  .epigraph::after { content: "」"; color: #ccc; }
+
+  /* 语录卡片 */
+  .quote-card {
+    margin-bottom: 32px;
+    padding: 24px;
+    background: #f9f7f6;
+    border-radius: 10px;
+    border-left: 4px solid;
+    transition: background 0.2s;
+  }
+  .quote-card:hover { background: #f3f0ed; }
+  .theme-courage-growth-border { border-color: #e74c3c; }
+  .theme-love-loneliness-border { border-color: #e91e63; }
+  .theme-life-wisdom-border { border-color: #4caf50; }
+  .theme-dreams-perseverance-border { border-color: #ff9800; }
+  .theme-biographies-border { border-color: #2196f3; }
+
+  .quote-text {
+    font-size: 17px;
     line-height: 2;
     letter-spacing: 0.5px;
-    color: #444;
+    margin-bottom: 12px;
   }
-  .content p { margin-bottom: 20px; text-indent: 2em; }
-  .content h2 {
-    font-size: 19px;
-    margin: 32px 0 16px;
-    padding-left: 14px;
-    border-left: 4px solid;
-    font-weight: 600;
-    color: #333;
-    text-indent: 0;
-  }
-  .content blockquote {
-    margin: 20px 0;
-    padding: 16px 20px;
-    background: #f5f2f0;
-    border-radius: 8px;
-    border-left: 4px solid #d4a574;
-    font-style: italic;
-    color: #666;
-    text-indent: 0;
-  }
-  .content blockquote .source {
-    display: block;
-    text-align: right;
-    margin-top: 8px;
+  .quote-source {
     font-size: 13px;
-    color: #999;
-    font-style: normal;
+    color: #888;
+    text-align: right;
+  }
+  .quote-source .author {
+    color: #666;
+    font-weight: 500;
   }
 
+  /* 每日小结 */
+  .summary {
+    margin-top: 36px;
+    padding: 20px;
+    background: #f0f7ff;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #555;
+  }
+  .summary-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2196f3;
+    margin-bottom: 8px;
+  }
+
+  /* 页脚 */
   .footer {
     margin-top: 40px;
     padding-top: 20px;
@@ -94,56 +117,71 @@
     letter-spacing: 1px;
   }
 
+  /* 响应式 */
   @media (max-width: 480px) {
     .container { padding: 24px 16px; }
-    .article-title { font-size: 19px; }
-    .content { font-size: 15px; }
+    .quote-text { font-size: 16px; }
+    .quote-card { padding: 18px; }
   }
 </style>
 </head>
 <body>
 <div class="container">
+
+  <!-- 头部 -->
   <div class="header">
-    <div class="date">2026年12月05日 星期六</div>
-    <div class="article-title">📜 从失败中崛起的创始人智慧</div>
-    <span class="theme-tag theme-biographies">人物传记</span>
+    <div class="date">2026年12月08日 星期二</div>
+    <span class="theme-label theme-love-loneliness">爱与孤独</span>
   </div>
-  <div class="content">
-    每一个伟大的企业背后，都有一个不平凡的创始人。他们的思考、决策与坚持，为我们提供了超越时代的智慧。
 
-<h2>📜 关于「人物传记」的另一种解读</h2>
+  <!-- 引言 -->
+  <div class="epigraph">每一段文字都是一扇窗，推开它，便是另一个世界。</div>
 
-<blockquote>创新是区别领导者和追随者的唯一标准。<span class="source">—— 史蒂夫·乔布斯《乔布斯传记访谈》</span></blockquote>
-
-<p>每一位伟大的创始人，都是从普通人开始的。史蒂夫·乔布斯的经历证明，成功没有捷径，只有比别人多走一步的坚持。在不确定中做决策，在质疑中坚持方向，这是所有优秀企业家的共同特质。</p>
-
-<blockquote>华为没有成功，只是在成长。<span class="source">—— 任正非《华为的冬天》</span></blockquote>
-
-<p>创业的本质，是解决问题。任正非的这句话揭示了商业最朴素也最深刻的真理——你解决的问题越大，创造的价值就越大。在追逐风口之前，不如先想想你能为世界解决什么问题。</p>
-
-<h2>那些文字教会我们的事</h2>
-
-<blockquote>Be fearful when others are greedy and greedy when others are fearful. 在别人贪婪时恐惧，在别人恐惧时贪婪。<span class="source">—— 沃伦·巴菲特《巴菲特2008年纽约时报专栏》</span></blockquote>
-
-<p>第一性原理是顶级思考者共有的思维方式。沃伦·巴菲特的决策逻辑提醒我们，回归事物最基本的原理去思考，往往能发现被大多数人忽略的机会。真正的创新，来自于对常识的重新审视。</p>
-
-<blockquote>Margin is a sign of weakness. 利润率是软弱的标志。<span class="source">—— 杰夫·贝索斯《1997年贝索斯致股东信》</span></blockquote>
-
-<p>每一位伟大的创始人，都是从普通人开始的。杰夫·贝索斯的经历证明，成功没有捷径，只有比别人多走一步的坚持。在不确定中做决策，在质疑中坚持方向，这是所有优秀企业家的共同特质。</p>
-
-<h2>📜 关于「人物传记」的另一种解读</h2>
-
-<blockquote>The best way to predict the future is to create it. 预测未来最好的方式就是创造它。<span class="source">—— 彼得·德鲁克《彼得·德鲁克管理名言（被广泛引用）》</span></blockquote>
-
-<p>创业的本质，是解决问题。彼得·德鲁克的这句话揭示了商业最朴素也最深刻的真理——你解决的问题越大，创造的价值就越大。在追逐风口之前，不如先想想你能为世界解决什么问题。</p>
-
-<blockquote>方法论是通用的，但每个公司的情况是独特的，不能照搬。<span class="source">—— 张一鸣《字节跳动9周年演讲》</span></blockquote>
-
-<p>第一性原理是顶级思考者共有的思维方式。张一鸣的决策逻辑提醒我们，回归事物最基本的原理去思考，往往能发现被大多数人忽略的机会。真正的创新，来自于对常识的重新审视。</p>
-
-<p>每一段文字都是一次与作者的对话，每一次阅读都是一次自我发现。📜 希望你在这份摘录中，找到那个触动你的句子，让它成为你前行的力量。</p>
+  <!-- 语录列表 -->
+  
+  <div class="quote-card theme-love-loneliness-border">
+    <div class="quote-text">人的心只容得下一定程度的绝望，海绵已经吸够了水，即使大海从它上面流过，也不能再给它增添一滴水了。</div>
+    <div class="quote-source">—— <span class="author">维克多·雨果</span>《巴黎圣母院》 · 绝望 · 孤独 · 极限</div>
   </div>
-  <div class="footer">— 每日一摘 · 周末深度 —</div>
+
+  <div class="quote-card theme-love-loneliness-border">
+    <div class="quote-text">如果没有你，如此的良辰美景，叫我与何人说。</div>
+    <div class="quote-source">—— <span class="author">让-皮埃尔·热内</span>《天使爱美丽》 · 爱情 · 孤独 · 遗憾</div>
+  </div>
+
+  <div class="quote-card theme-love-loneliness-border">
+    <div class="quote-text">爱是恒久忍耐，又有恩慈；爱是不嫉妒，爱是不自夸，不张狂。</div>
+    <div class="quote-source">—— <span class="author">使徒保罗</span>《圣经·哥林多前书》 · 爱情 · 包容 · 信仰</div>
+  </div>
+
+  <div class="quote-card theme-love-loneliness-border">
+    <div class="quote-text">孤独不是在山上而是在街上，不在一个人里面而在许多人中间。</div>
+    <div class="quote-source">—— <span class="author">周国平</span>《人与永恒》 · 孤独 · 人群 · 哲思</div>
+  </div>
+
+  <div class="quote-card theme-love-loneliness-border">
+    <div class="quote-text">生命中所有的灿烂，终将用寂寞来偿还。</div>
+    <div class="quote-source">—— <span class="author">加西亚·马尔克斯</span>《百年孤独》 · 孤独 · 生命 · 感悟</div>
+  </div>
+
+  <div class="quote-card theme-love-loneliness-border">
+    <div class="quote-text">一个人至少拥有一个梦想，有一个理由去坚强。心若没有栖息的地方，到哪里都是在流浪。</div>
+    <div class="quote-source">—— <span class="author">三毛</span>《撒哈拉的故事》 · 孤独 · 梦想 · 归宿</div>
+  </div>
+
+  <div class="quote-card theme-love-loneliness-border">
+    <div class="quote-text">爱情是叹息吹起的一阵烟；恋人的眼中有它净化了的火星；恋人的眼泪是它激起的波涛。它又是最智慧的疯狂，哽喉的苦味，沁舌的蜜糖。</div>
+    <div class="quote-source">—— <span class="author">威廉·莎士比亚</span>《罗密欧与朱丽叶》 · 爱情 · 矛盾 · 经典</div>
+  </div>
+
+  <!-- 每日小结 -->
+  <div class="summary">
+    <div class="summary-title">📝 今日小结</div>
+    <p>💕 今日与你分享 7 段关于「爱与孤独」的文字，来自 维克多·雨果、让-皮埃尔·热内、使徒保罗、周国平、加西亚·马尔克斯、三毛、威廉·莎士比亚 等作家。愿这些句子在你需要的时刻，给你一点力量、一点慰藉。</p>
+  </div>
+
+  <!-- 页脚 -->
+  <div class="footer">— 每日一摘 · 用文字温暖你 —</div>
 </div>
 </body>
 </html>
