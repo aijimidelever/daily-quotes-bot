@@ -1,79 +1,86 @@
 # 📜 每日一摘 · 人物传记
 
-> 2026年12月18日 | 主题：人物传记
+> 2026年12月19日 | 主题：人物传记
 
-*文字是时间的酿酒，越陈越香。*
+*有些句子，初见是惊艳，再见是人生。*
 
 ---
 
 ### 1.
-
-> Our cost plus is actually the price that we think customers would accept, but that is everyone's cost plus. If you think about it that way, it's a very different strategy. 我们的成本加价实际上是消费者愿意接受的价格，如果你这样思考，这是一个非常不同的策略。
-
-—— **黄峥**《财经专访拼多多黄峥》
- `用户` `策略` `创新`
-
-### 2.
-
-> We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten. 人们总是高估未来两年的变化，低估未来十年的变化。
-
-—— **比尔·盖茨**《未来之路》
- `远见` `科技` `趋势`
-
-### 3.
 
 > 企业应该像自来水一样，让所有人都能享受到优质的产品。
 
 —— **松下幸之助**《松下幸之助演讲》
  `使命` `普惠` `经营`
 
-### 4.
+### 2.
 
-> The people who are crazy enough to think they can change the world are the ones who do. 只有那些疯狂到以为自己能改变世界的人，才能真正改变世界。
+> Stay hungry, stay foolish. 求知若饥，虚心若愚。
 
-—— **史蒂夫·乔布斯**《苹果公司「Think Different」广告词》
- `改变世界` `创新` `勇气`
+—— **史蒂夫·乔布斯**《2005年斯坦福大学毕业演讲》
+ `求知` `谦逊` `创新`
 
-### 5.
+### 3.
 
 > 今天很残酷，明天更残酷，后天很美好，但绝大多数人死在明天晚上。
 
 —— **马云**《马云：未来已来》
  `坚持` `创业` `信念`
 
+### 4.
+
+> The biggest risk is not taking any risk. 最大的风险就是不去冒任何风险。
+
+—— **马克·扎克伯格**《马克·扎克伯格公开演讲》
+ `冒险` `勇气` `创业`
+
+### 5.
+
+> We are what we choose. 我们就是我们所做选择的总和。
+
+—— **杰夫·贝索斯**《2010年普林斯顿大学毕业演讲》
+ `选择` `人生` `责任`
+
 ### 6.
 
-> Develop a company as a product. 像打造产品一样打造公司。
+> The first rule of compounding: never interrupt it unnecessarily. 复利的第一条规则：除非万不得已，否则永远不要打断它。
 
-—— **张一鸣**《字节跳动内部沟通》
- `管理` `产品思维` `组织`
+—— **查理·芒格**《穷查理宝典》
+ `投资` `复利` `智慧`
 
 ### 7.
 
-> All our dreams can come true if we have the courage to pursue them. 只要我们有勇气去追求，所有的梦想都能成真。
+> 人们往往高估自己一年能做的事，而低估自己十年能做的事。
 
-—— **沃尔特·迪士尼**《沃尔特·迪士尼传记》
- `梦想` `勇气` `追求`
+—— **李彦宏**《李彦宏内部演讲》
+ `远见` `耐心` `坚持`
 
 ### 8.
 
-> I would rather be optimistic and wrong than pessimistic and right. 我宁愿乐观而错误，也不愿悲观而正确。
+> 有时候不是因为我们看到了机会才去坚持，而是因为坚持了才看到机会。
 
-—— **埃隆·马斯克**《特斯拉股东大会演讲》
- `乐观` `冒险` `心态`
+—— **马化腾**《马化腾内部讲话》
+ `坚持` `机遇` `信念`
 
 ### 9.
 
-> 宁做创业狼，不做打工狗。当然这话粗了些，但道理是对的。
+> When something is important enough, you do it even if the odds are not in your favor. 当一件事足够重要时，即使胜算不大，你也要去做。
 
-—— **周鸿祎**《周鸿祎公开演讲》
- `创业` `拼搏` `志向`
+—— **埃隆·马斯克**《埃隆·马斯克传》
+ `坚持` `信念` `行动力`
+
+### 10.
+
+> 人这一辈子，一定要做一件让自己骄傲的事情。
+
+—— **柳传志**《柳传志内部讲话》
+ `使命感` `创业` `成就`
 
 ---
 
 **📝 今日小结**
 
-📜 今日与你分享 9 段关于「人物传记」的文字，来自 黄峥、比尔·盖茨、松下幸之助、史蒂夫·乔布斯、马云、张一鸣、沃尔特·迪士尼、埃隆·马斯克、周鸿祎 等作家。愿这些句子在你需要的时刻，给你一点力量、一点慰藉。
+📜 今日与你分享 10 段关于「人物传记」的文字，来自 松下幸之助、史蒂夫·乔布斯、马云、马克·扎克伯格、杰夫·贝索斯、查理·芒格、李彦宏、马化腾、埃隆·马斯克、柳传志 等作家。愿这些句子在你需要的时刻，给你一点力量、一点慰藉。
 
 ---
 *— 每日一摘 · 用文字温暖你 —*
